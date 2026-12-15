@@ -5,15 +5,15 @@
     "name": "Aritra Das",
     "url": "https://scholar.google.com/citations?hl=en&user=EVtLmwcAAAAJ"
   },
-  "syncedAt": "2026-11-18T02:59:10+00:00",
+  "syncedAt": "2026-12-15T06:41:18+00:00",
   "publications": [
     {
       "id": "EVtLmwcAAAAJ:IjCSPb-OGe4C",
-      "title": "Grokking Modular Polynomials",
+      "title": "Grokking modular polynomials",
       "authors": "D Doshi, T He, A Das, A Gromov",
       "venue": "arXiv preprint arXiv:2406.03495",
       "year": 2024,
-      "citationCount": 19,
+      "citationCount": 20,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EVtLmwcAAAAJ&citation_for_view=EVtLmwcAAAAJ%3AIjCSPb-OGe4C"
     },
     {
@@ -29,17 +29,26 @@
       "id": "EVtLmwcAAAAJ:UeHWp8X0CEIC",
       "title": "Learning to grok: Emergence of in-context learning and skill composition in modular arithmetic tasks",
       "authors": "T He, D Doshi, A Das, A Gromov",
-      "venue": "Advances in Neural Information Processing Systems 37, 13244-13273",
+      "venue": "ICML 2024 Workshop on Mechanistic Interpretability",
       "year": 2024,
-      "citationCount": 51,
+      "citationCount": 54,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EVtLmwcAAAAJ&citation_for_view=EVtLmwcAAAAJ%3AUeHWp8X0CEIC"
+    },
+    {
+      "id": "EVtLmwcAAAAJ:W7OEmFMy1HYC",
+      "title": "What's in a Tree ? Hierarchical n-gram models as controlled approximators of language",
+      "authors": "A Das, F Cagnetta, D Doshi, VV Albert, M Barkeshli, A Gromov",
+      "venue": "arXiv preprint arXiv:2611.23093",
+      "year": 2026,
+      "citationCount": null,
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EVtLmwcAAAAJ&citation_for_view=EVtLmwcAAAAJ%3AW7OEmFMy1HYC"
     },
     {
       "id": "EVtLmwcAAAAJ:Y0pCki6q_DkC",
       "title": "HomID : Benchmarking Intrinsic Dimension Estimators on Homogenous Manifolds with Anisotropic Embeddings",
       "authors": "A Das, JT Iosue, VV Albert",
       "venue": "https://arxiv.org/abs/2510.01335v2",
-      "year": null,
+      "year": 2025,
       "citationCount": null,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EVtLmwcAAAAJ&citation_for_view=EVtLmwcAAAAJ%3AY0pCki6q_DkC"
     },
@@ -47,8 +56,8 @@
       "id": "EVtLmwcAAAAJ:qjMakFHDy7sC",
       "title": "To grok or not to grok: Disentangling generalization and memorization on corrupted algorithmic datasets",
       "authors": "D Doshi, A Das, T He, A Gromov",
-      "venue": "arXiv preprint arXiv:2310.13061",
-      "year": 2023,
+      "venue": "International Conference on Learning Representations 2024, 3782-3810",
+      "year": 2024,
       "citationCount": 13,
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EVtLmwcAAAAJ&citation_for_view=EVtLmwcAAAAJ%3AqjMakFHDy7sC"
     },
