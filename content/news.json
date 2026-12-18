@@ -1,9 +1,21 @@
 [
   {
-    "date": "2026-11-17",
-    "title": "New preprint: What’s in a Tree?",
-    "summary": "Tree-grams as controlled approximators of language.",
-    "url": "./projects/tree-grams/",
+    "date": "2026-12-17",
+    "title": "Paper Acceptance.",
+    "summary": "Our paper on tree-grams is accepted to ICLR 2027.",
+    "url": "https://openreview.net/forum?id=vXk0HWByZT",
     "paperUrl": "https://arxiv.org/abs/2611.23093"
+  },
+  {
+    "date": "2026-11-03",
+    "title": "Paper Acceptance.",
+    "summary": "Our paper on HomID is accepted to TMLR.",
+    "url": "https://openreview.net/forum?id=aBJAPDsNvm",
+    "paperUrl": "https://arxiv.org/abs/2510.01335v2"
+  },
+  {
+    "date": "2025-09-03",
+    "title": "Advancement to Candidacy.",
+    "summary": "Aritra has advanced to candidacy at UMD.",
   }
 ]
