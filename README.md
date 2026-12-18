@@ -23,7 +23,7 @@ Open <http://127.0.0.1:4173>. Use `PORT=4174 npm start` to select a different po
 | File                           | Purpose                                                                                      |
 | ------------------------------ | -------------------------------------------------------------------------------------------- |
 | `content/projects/*.md`        | One editable article per project: title, introduction, sections, takeaway, and glossary      |
-| `content/news.json`            | Dated news items shown above the homepage introduction |
+| `content/news.json`            | Dated news items shown between the introduction and Projects |
 | `content/projects.json`        | Homepage card titles and summaries, paper metadata, and animation captions                   |
 | `content/site.json`            | Author name, Scholar profile ID, and public site URL                                         |
 | `data/publications.json`       | Last successful Scholar snapshot; maintained by the updater                                  |

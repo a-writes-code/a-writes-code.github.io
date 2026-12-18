@@ -74,7 +74,7 @@ function newsSection() {
   const items = [...news].sort((a, b) => b.date.localeCompare(a.date));
   return `<section id="news" class="news container" aria-labelledby="news-heading">
     <h2 id="news-heading">News<span class="accent">.</span></h2>
-    <ol class="news-list">${items.map((item) => `<li><time datetime="${escape(item.date)}">${formatDate.format(new Date(`${item.date}T00:00:00Z`))}</time><div><h3><a href="${escape(item.url)}">${escape(item.title)} <span aria-hidden="true">→</span></a></h3><p>${escape(item.summary)}${item.paperUrl ? ` ${externalLink(item.paperUrl, "Read the paper")}` : ""}</p></div></li>`).join("\n")}</ol>
+    <ol class="news-list">${items.map((item) => `<li><time datetime="${escape(item.date)}">${formatDate.format(new Date(`${item.date}T00:00:00Z`))}</time><div><h3>${item.url ? `<a href="${escape(item.url)}">${escape(item.title)} <span aria-hidden="true">→</span></a>` : escape(item.title)}</h3><p>${escape(item.summary)}${item.paperUrl ? ` ${externalLink(item.paperUrl, "Read the paper")}` : ""}</p></div></li>`).join("\n")}</ol>
   </section>`;
 }
 
