@@ -43,6 +43,7 @@ const readJson = async (path) =>
   JSON.parse(await readFile(`${root}${path}`, "utf8"));
 const config = await readJson("content/site.json");
 const projects = await readJson("content/projects.json");
+const news = await readJson("content/news.json");
 for (const project of projects) {
   if (!/^[a-z0-9-]+$/.test(project.slug))
     throw new Error("Invalid project slug");
@@ -62,6 +63,20 @@ const escape = (text = "") =>
   );
 const externalLink = (href, text, className = "text-link") =>
   `<a class="${className}" href="${escape(href)}" target="_blank" rel="noopener noreferrer">${escape(text)} <span aria-hidden="true">↗</span></a>`;
+
+function newsSection() {
+  const formatDate = new Intl.DateTimeFormat("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+  const items = [...news].sort((a, b) => b.date.localeCompare(a.date));
+  return `<section id="news" class="news container" aria-labelledby="news-heading">
+    <h2 id="news-heading">News<span class="accent">.</span></h2>
+    <ol class="news-list">${items.map((item) => `<li><time datetime="${escape(item.date)}">${formatDate.format(new Date(`${item.date}T00:00:00Z`))}</time><div><h3><a href="${escape(item.url)}">${escape(item.title)} <span aria-hidden="true">→</span></a></h3><p>${escape(item.summary)}${item.paperUrl ? ` ${externalLink(item.paperUrl, "Read the paper")}` : ""}</p></div></li>`).join("\n")}</ol>
+  </section>`;
+}
 
 function animation(project, compact = false) {
   const duration = project.duration ?? 12;
@@ -145,6 +160,7 @@ html = html.replace(
 );
 
 for (const [name, content] of [
+  ["NEWS", newsSection()],
   ["PROJECTS", projectSection()],
   ["PUBLICATIONS", publicationSection()],
 ]) {

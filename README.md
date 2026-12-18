@@ -23,6 +23,7 @@ Open <http://127.0.0.1:4173>. Use `PORT=4174 npm start` to select a different po
 | File                           | Purpose                                                                                      |
 | ------------------------------ | -------------------------------------------------------------------------------------------- |
 | `content/projects/*.md`        | One editable article per project: title, introduction, sections, takeaway, and glossary      |
+| `content/news.json`            | Dated news items shown above the homepage introduction |
 | `content/projects.json`        | Homepage card titles and summaries, paper metadata, and animation captions                   |
 | `content/site.json`            | Author name, Scholar profile ID, and public site URL                                         |
 | `data/publications.json`       | Last successful Scholar snapshot; maintained by the updater                                  |
@@ -49,7 +50,9 @@ After changing project content, run:
 npm run check
 ```
 
-This regenerates the articles and homepage blocks. Keep the `PROJECTS` and `PUBLICATIONS` comment markers in `index.html`. Content inside those markers is generated. A project's `scholarId` connects its story with the corresponding publication.
+This regenerates the articles and homepage blocks. Keep the `NEWS`, `PROJECTS`, and `PUBLICATIONS` comment markers in `index.html`. Content inside those markers is generated. A project's `scholarId` connects its story with the corresponding publication.
+
+To add an announcement, edit `content/news.json`. Each item has a date (`YYYY-MM-DD`), title, summary, and URL. The optional `paperUrl` adds a paper link. Items appear newest first. Commit to `main` to publish.
 
 ## Validate and build
 
